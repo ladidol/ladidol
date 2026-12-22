@@ -1,52 +1,21 @@
-<!-- ### Hi there 👋 -->
+![Hello, I’m XiaoXiao! · @ladidol](assets/lakeside.svg)
 
-<!--
-**ladidol/ladidol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 我是小小，平时用 **Java** 和 **Go** 写后端。
 
-Here are some ideas to get you started:
+🛠️ [OpenIDEA](https://github.com/l0ng-ai/openidea) 贡献者，兼职[小小 PR 产出机器](https://github.com/l0ng-ai/openidea/pulls?q=is%3Apr+author%3Aladidol+is%3Amerged)。最近也在尝试给更多开源项目提 PR。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-# Hello I'm XiaoXiao!
-
-<!--
-  <img src="https://figurebed-ladidol.oss-cn-chengdu.aliyuncs.com/img/202207250006010.png" width="1000px">
--->
-blog: 
-
-
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=ladidol&include_all_commits=true&count_private-true&custom_title=ladidol'%20GitHub%20Stats&line_height=30&show_icons=true&hide_border=true&bg_color=192133&title_color=efb752&icon_color=efb752&text_color=70bed9">
+🤖 在 AI 上做了不少探索，有些好玩的项目还在打磨，希望以后能开源给大家用！
 
 ### Technology Stack
-![Java](https://img.shields.io/badge/-Java-192133?style=flat-square&logo=java&logoColor=white)
-![Springboot](https://img.shields.io/badge/-SpringBoot-192133?style=flat-square&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/-Spring-192133?style=flat-square&logo=Spring&logoColor=white)
-![SpringMVC](https://img.shields.io/badge/-SpringMVC-192133?style=flat-square&logo=Spring&logoColor=white)
-![Mybatis](https://img.shields.io/badge/-Mybatis-192133?style=flat-square&logo=apache&logoColor=white)
-<!-- es和nacos和zookeeper和springclouds alibaba和kafka -->
-![Nginx](https://img.shields.io/badge/-Nginx-192133?logo=NGINX)
-![Redis](https://img.shields.io/badge/-Redis-192133?logo=Redis)
-![Git](https://img.shields.io/badge/-Git-192133?logo=Git)
-![Dubbo](https://img.shields.io/badge/-Dubbo-192133?style=flat-square&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-192133?logo=Linux)
-![Docker](https://img.shields.io/badge/-Docker-192133?logo=Docker)
 
-### Project
-<!-- 设计模式, 算法, sso, spring, dubbo, 计算机网络, 操作系统 -->
-待定.
+![Java](https://img.shields.io/badge/-Java-192133?style=flat-square&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/-Go-192133?style=flat-square&logo=go&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-192133?style=flat-square&logo=springboot&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-192133?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-192133?style=flat-square&logo=redis&logoColor=white) ![Git](https://img.shields.io/badge/-Git-192133?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-192133?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-192133?style=flat-square&logo=docker&logoColor=white)
 
+### Projects
 
-## Visitor Count
-![Visitor Count](https://profile-counter.glitch.me/ladidol/count.svg)
+- [个人博客](https://github.com/ladidol/hexo-blog-satoken) · 同一套 Vue 前端，后端可以选 Java 或 Go。
+- 刷题记录 · 2022 年「[小小来交作业了](https://github.com/FANGDEI/leetcode/pull/1)」，2026 年「[打卡第二天：康复训练](https://github.com/FANGDEI/leetcode/commit/711d0a3d3df317aed86ad993d19a4de08c495caa)」。
+- [京张铁路遗址公园设计提案](https://github.com/open-city-ai/haidian/blob/main/submissions/ladidol/never-off-jingzhang/proposal.md) · 断网了，游客怎么找路、避雨和求助？
 
+---
 
-![Metrics](https://metrics.lecoq.io/ladidol?template=classic&isocalendar=1&languages=1&introduction=1&habits=1&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&isocalendar=false&isocalendar.duration=full-year&languages=false&languages.limit=8&languages.threshold=0%25&languages.other=false&languages.colors=github&languages.sections=most-used&languages.indepth=false&languages.analysis.timeout=15&languages.categories=markup%2C%20programming&languages.recent.categories=markup%2C%20programming&languages.recent.load=300&languages.recent.days=14&habits=false&habits.from=200&habits.days=14&habits.facts=true&habits.charts=false&habits.charts.type=classic&habits.trim=false&habits.languages.limit=8&habits.languages.threshold=0%25&introduction=false&introduction.title=true&config.timezone=Asia%2FHong_Kong&config.twemoji=true)
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ladidol&show_icons=true&hide_rank=true&hide_border=true&bg_color=192133&title_color=efb752&icon_color=efb752&text_color=70bed9&custom_title=GitHub%20Stats&disable_animations=true)

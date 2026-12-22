@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 210" width="960" height="210" role="img" aria-labelledby="title">
+  <title id="title">Hello, I’m XiaoXiao! · @ladidol</title>
+  <defs>
+    <radialGradient id="sky" cx="73%" cy="67%" r="65%" gradientTransform="translate(0 -.67) scale(1 2)">
+      <stop stop-color="#ffc679"/>
+      <stop offset=".22" stop-color="#d97b70"/>
+      <stop offset=".5" stop-color="#545680"/>
+      <stop offset="1" stop-color="#14213b"/>
+    </radialGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#6589a1"/>
+      <stop offset="1" stop-color="#244365"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-8 19h4l-9 16h6l-11 17h16v8h4v-8h16L7 35h6L4 19h4Z"/>
+    <path id="star" d="M0-6L1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <clipPath id="frame"><rect width="960" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="210" fill="url(#sky)"/>
+    <g fill="#ffe9bb">
+      <use xlink:href="#star" x="506" y="51"/>
+      <use xlink:href="#star" x="808" y="33"/>
+      <use xlink:href="#star" transform="translate(390 28) scale(.65)"/>
+      <circle cx="452" cy="33" r="1.5"/><circle cx="564" cy="26" r="1.5"/>
+      <circle cx="607" cy="63" r="1"/><circle cx="645" cy="38" r="1"/>
+      <circle cx="851" cy="54" r="1.5"/><circle cx="920" cy="20" r="1"/>
+      <circle cx="748" cy="17" r="1.5"/><circle cx="315" cy="44" r="1"/>
+      <circle cx="99" cy="29" r="1"/><circle cx="473" cy="132" r="1"/>
+      <circle cx="700" cy="102" r="37" fill="#ffdf92" opacity=".2"/>
+      <circle cx="700" cy="102" r="29"/>
+    </g>
+    <!-- Distant ridges and the lake -->
+    <path fill="#815f7b" d="M400 169L542 87 568 98 609 74 689 122 713 116 782 71 827 98 897 55 960 85V180Z"/>
+    <path fill="#444d70" d="M308 182L486 122 516 126 558 102 650 137 691 143 763 111 790 107 855 76 960 122V182Z"/>
+    <path fill="#283e60" d="M0 172L274 158 384 165 488 135 527 140 572 129 684 154 720 153 808 123 960 104V195H0Z"/>
+    <path fill="url(#lake)" d="M500 155H960V210H450Z"/>
+    <path stroke="#ffd394" stroke-width="2" stroke-linecap="round" d="M672 157h55m-43 4h29m-41 5h31m5 0h16m-37 5h21m-10 6h28m-45 5h22m-5 8h16m-36 8h18"/>
+    <path stroke="#90afbf" stroke-width="2" opacity=".7" d="M570 161h62m-24 6h38m-17 9h24m-76 7h46m112-20h32m-39 10h40m-27 14h65m-198 9h51"/>
+    <!-- A little cabin on the near shore -->
+    <g fill="#152b47">
+      <use xlink:href="#pine" transform="translate(813 106) scale(.92)"/>
+      <use xlink:href="#pine" transform="translate(788 124) scale(.57)"/>
+      <use xlink:href="#pine" transform="translate(929 59) scale(1.9)"/>
+      <use xlink:href="#pine" transform="translate(891 92) scale(1.25)"/>
+      <path d="M743 164L817 147 960 140V186L853 171Z"/>
+    </g>
+    <path fill="#a45b50" d="M826 156V135L843 118 860 135V156Z"/>
+    <path fill="#382e48" d="M860 135H886V156H860Z"/>
+    <path fill="#182239" d="M819 137L842 114H875L892 137H857L842 121 826 137Z M864 117V105H871V117Z"/>
+    <path fill="#ffcf78" d="M838 156V139H847V156ZM865 141H871V149H865ZM874 141H880V149H874Z"/>
+    <path fill="none" stroke="#ffddbf" stroke-opacity=".52" stroke-width="3" stroke-linecap="round" d="M868 98Q884 93 874 85T891 71"/>
+    <g fill="#101f36">
+      <path d="M0 166L383 173 478 154 511 153 558 160 622 175 555 180 490 195 623 210H0ZM748 210L847 183 960 173V210Z"/>
+      <use xlink:href="#pine" transform="translate(531 121) scale(.8)"/>
+      <use xlink:href="#pine" transform="translate(510 104) scale(1.1)"/>
+      <use xlink:href="#pine" transform="translate(561 140) scale(.5)"/>
+      <use xlink:href="#pine" transform="translate(960 28) scale(2.8)"/>
+      <use xlink:href="#pine" transform="translate(905 131) scale(1.1)"/>
+    </g>
+    <text x="50" y="101" font-family="system-ui, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5" fill="#fff8ef">Hello, I’m XiaoXiao!<tspan fill="#ffcb78">_</tspan></text>
+    <text x="52" y="144" font-family="ui-monospace, monospace" font-size="27" fill="#ffd18a">@ladidol</text>
+  </g>
+</svg>
