@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 210" width="960" height="210" role="img" aria-labelledby="title">
-  <title id="title">Hi, I’m XiaoXiao · @ladidol</title>
+  <title id="title">Hello, I’m XiaoXiao! · @ladidol</title>
   <defs>
     <radialGradient id="sky" cx="73%" cy="67%" r="65%" gradientTransform="translate(0 -.67) scale(1 2)">
       <stop stop-color="#ffc679"/>
@@ -57,7 +57,7 @@
       <use xlink:href="#pine" transform="translate(960 28) scale(2.8)"/>
       <use xlink:href="#pine" transform="translate(905 131) scale(1.1)"/>
     </g>
-    <text x="50" y="101" font-family="system-ui, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#fff8ef">Hi, I’m XiaoXiao<tspan fill="#ffcb78">_</tspan></text>
+    <text x="50" y="101" font-family="system-ui, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5" fill="#fff8ef">Hello, I’m XiaoXiao!<tspan fill="#ffcb78">_</tspan></text>
     <text x="52" y="144" font-family="ui-monospace, monospace" font-size="27" fill="#ffd18a">@ladidol</text>
   </g>
 </svg>
